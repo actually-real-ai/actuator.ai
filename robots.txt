@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://actuator.actually-real-ai.com/sitemap.xml

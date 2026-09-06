@@ -1,2 +1,6 @@
 session-id
 .work/
+.wrangler/
+prompt
+*.zip
+

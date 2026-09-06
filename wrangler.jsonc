@@ -1,0 +1,19 @@
+{
+  "name": "actuator-site",
+  "main": "actuator-worker.js",
+  "compatibility_date": "2026-08-31",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".work/actuator-dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/news/*", "!/news/"]
+  },
+  "routes": [
+    {
+      "pattern": "actuator.actually-real-ai.com",
+      "custom_domain": true
+    }
+  ]
+}

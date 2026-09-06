@@ -1,0 +1,15 @@
+{
+  "name": "defender-site",
+  "compatibility_date": "2026-08-31",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../.work/defender-dist"
+  },
+  "routes": [
+    {
+      "pattern": "defender.actually-real-ai.com",
+      "custom_domain": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "entertainer-site",
+  "compatibility_date": "2026-08-31",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../.work/entertainer-dist"
+  },
+  "routes": [
+    {
+      "pattern": "entertainer.actually-real-ai.com",
+      "custom_domain": true
+    }
+  ]
+}
